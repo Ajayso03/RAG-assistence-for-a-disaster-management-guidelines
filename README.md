@@ -2,10 +2,6 @@
 
 > **A multi-format Retrieval-Augmented Generation (RAG) system for answering disaster-management questions using grounded information from PDFs, SOPs, Excel spreadsheets, and CSV directories.**
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)](https://www.python.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit\&logoColor=white)](https://streamlit.io/)
-[![RAG](https://img.shields.io/badge/AI-Retrieval--Augmented%20Generation-purple)](#-system-architecture)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](#-license)
 
 ## 📌 Overview
 
