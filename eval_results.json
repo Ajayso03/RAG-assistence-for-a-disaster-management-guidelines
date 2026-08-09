@@ -1,0 +1,402 @@
+[
+  {
+    "question_id": 1,
+    "category": "Cyclone Policy (PDF)",
+    "question": "What are the four official stages of cyclone warnings issued by the meteorology department?",
+    "answer": "Based on official disaster management guidelines:\n\u2022 NATIONAL DISASTER MANAGEMENT AUTHORITY (NDMA) Guidelines for Management of Cyclonic Storms & Coastal Hazards Section 1: Cyclone Warning Stages & Communication Protocols The India Meteorological Department (IMD) in coordination with NDMA operates a standardized four-stage cyclone warning system for coastal vulnerability zones: 1 [1]\n\u2022 Stage 1 - Pre-Cyclone Watch: Issued 72 hours in advance of expected disturbance formation [1]\n\u2022 Stage 2 - Cyclone Alert: Issued 48 hours prior to expected landfall [2]\n\u2022 Stage 3 - Cyclone Warning: Issued 24 hours prior to landfall [2]",
+    "faithfulness_score": 100.0,
+    "refusal": false,
+    "citations": [
+      {
+        "source_id": "[1]",
+        "filename": "NDMA_National_Cyclone_Management_Guidelines.pdf",
+        "section": "Section 3.2 - Water Purification Standards: Drinking water distributed in emergency relief camps must undergo chlorination",
+        "location": "Page 1",
+        "file_type": "PDF",
+        "text_snippet": "NATIONAL DISASTER MANAGEMENT AUTHORITY (NDMA) Guidelines for Management of Cyclonic Storms & Coastal Hazards Section 1: Cyclone Warning Stages & Communication P...",
+        "rrf_score": 0.0325,
+        "cosine_sim": 0.6147
+      },
+      {
+        "source_id": "[2]",
+        "filename": "NDMA_National_Cyclone_Management_Guidelines.pdf",
+        "section": "Section 3.2 - Water Purification Standards: Drinking water distributed in emergency relief camps must undergo chlorination",
+        "location": "Page 1",
+        "file_type": "PDF",
+        "text_snippet": "hours in advance of expected disturbance formation. Alerts state nodal officers and emergency services. 2. Stage 2 - Cyclone Alert: Issued 48 hours prior to exp...",
+        "rrf_score": 0.032,
+        "cosine_sim": 0.6312
+      },
+      {
+        "source_id": "[3]",
+        "filename": "NDMA_National_Cyclone_Management_Guidelines.pdf",
+        "section": "Section 3.2 - Water Purification Standards: Drinking water distributed in emergency relief camps must undergo chlorination",
+        "location": "Page 1",
+        "file_type": "PDF",
+        "text_snippet": ", estimated storm surge height, wind speed bands, and mandatory evacuation directives. 4. Stage 4 - Post-Landfall Outlook: Issued 12 hours prior to landfall and...",
+        "rrf_score": 0.031,
+        "cosine_sim": 0.56
+      }
+    ]
+  },
+  {
+    "question_id": 2,
+    "category": "Evacuation SOP (PDF/SOP)",
+    "question": "What is the mandatory evacuation radius and shelter elevation standard for Category 4 Cyclones?",
+    "answer": "Based on official disaster management guidelines:\n\u2022 Mandatory Evacuation Radius: For Category 4 Severe Cyclonic Storms (sustained winds 130-180 km/h), a mandatory evacuation zone within a 10 km radius of the coastline must be enforced [1]\n\u2022 Shelter Elevation & Capacity Standards: Multi-purpose cyclone shelters (MPCS) must be built at [1]\n\u2022 , estimated storm surge height, wind speed bands, and mandatory evacuation directives [2]\n\u2022 Stage 4 - Post-Landfall Outlook: Issued 12 hours prior to landfall and maintained during crossing [2]",
+    "faithfulness_score": 100.0,
+    "refusal": false,
+    "citations": [
+      {
+        "source_id": "[1]",
+        "filename": "NDMA_National_Cyclone_Management_Guidelines.pdf",
+        "section": "Section 3.2 - Water Purification Standards: Drinking water distributed in emergency relief camps must undergo chlorination",
+        "location": "Page 1",
+        "file_type": "PDF",
+        "text_snippet": "for high-risk coastal sectors during severe cyclonic conditions: Section 2.1 - Mandatory Evacuation Radius: For Category 4 Severe Cyclonic Storms (sustained win...",
+        "rrf_score": 0.0328,
+        "cosine_sim": 0.6885
+      },
+      {
+        "source_id": "[2]",
+        "filename": "NDMA_National_Cyclone_Management_Guidelines.pdf",
+        "section": "Section 3.2 - Water Purification Standards: Drinking water distributed in emergency relief camps must undergo chlorination",
+        "location": "Page 1",
+        "file_type": "PDF",
+        "text_snippet": ", estimated storm surge height, wind speed bands, and mandatory evacuation directives. 4. Stage 4 - Post-Landfall Outlook: Issued 12 hours prior to landfall and...",
+        "rrf_score": 0.032,
+        "cosine_sim": 0.6051
+      },
+      {
+        "source_id": "[3]",
+        "filename": "NDMA_National_Cyclone_Management_Guidelines.pdf",
+        "section": "Section 3.2 - Water Purification Standards: Drinking water distributed in emergency relief camps must undergo chlorination",
+        "location": "Page 1",
+        "file_type": "PDF",
+        "text_snippet": "ion & Capacity Standards: Multi-purpose cyclone shelters (MPCS) must be built at an elevation of at least +15 meters above Mean Sea Level (MSL) to withstand ext...",
+        "rrf_score": 0.0311,
+        "cosine_sim": 0.6254
+      }
+    ]
+  },
+  {
+    "question_id": 3,
+    "category": "Shelter Infrastructure (Excel)",
+    "question": "Which district has the highest emergency shelter capacity and what is the facility capacity?",
+    "answer": "Based on official disaster management guidelines:\n\u2022 District: District East (Coastal Zone A) | Shelter_ID: MPCS-E-01 | Facility_Name: Sunrise Coastal Shelter Complex | Capacity_Persons: 5000 | Solar_Grid_KW: 50 | Filtration_System: Dual RO + UV | Status: Fully Operational [1]\n\u2022 i-district impact affects > 100,000 citizens, or when a formal state/national emergency declaration is triggered by the State Disaster Management Authority (SDMA) [2]\n\u2022 ion & Capacity Standards: Multi-purpose cyclone shelters (MPCS) must be built at an elevation of at least +15 meters above Mean Sea Level (MSL) to withstand extreme storm surge inundation [3]\n\u2022 Each shelter complex must provide a minimum space allotment of 3 [3]",
+    "faithfulness_score": 98.6,
+    "refusal": false,
+    "citations": [
+      {
+        "source_id": "[1]",
+        "filename": "Disaster_Resource_Inventory.xlsx",
+        "section": "Sheet: Emergency_Shelters",
+        "location": "Row 2",
+        "file_type": "Excel",
+        "text_snippet": "District: District East (Coastal Zone A) | Shelter_ID: MPCS-E-01 | Facility_Name: Sunrise Coastal Shelter Complex | Capacity_Persons: 5000 | Solar_Grid_KW: 50 |...",
+        "rrf_score": 0.0315,
+        "cosine_sim": 0.5911
+      },
+      {
+        "source_id": "[2]",
+        "filename": "SOP_Disaster_Response_Protocol.md",
+        "section": "1. Incident Command Structure (ICS) Activation Levels",
+        "location": "Section 2",
+        "file_type": "SoP",
+        "text_snippet": "i-district impact affects > 100,000 citizens, or when a formal state/national emergency declaration is triggered by the State Disaster Management Authority (SDM...",
+        "rrf_score": 0.0311,
+        "cosine_sim": 0.4423
+      },
+      {
+        "source_id": "[3]",
+        "filename": "NDMA_National_Cyclone_Management_Guidelines.pdf",
+        "section": "Section 3.2 - Water Purification Standards: Drinking water distributed in emergency relief camps must undergo chlorination",
+        "location": "Page 1",
+        "file_type": "PDF",
+        "text_snippet": "ion & Capacity Standards: Multi-purpose cyclone shelters (MPCS) must be built at an elevation of at least +15 meters above Mean Sea Level (MSL) to withstand ext...",
+        "rrf_score": 0.0308,
+        "cosine_sim": 0.4461
+      }
+    ]
+  },
+  {
+    "question_id": 4,
+    "category": "Emergency Personnel (CSV)",
+    "question": "Who is the primary nodal contact officer for flood control in District North, and what is their phone number?",
+    "answer": "Based on official disaster management guidelines:\n\u2022 District_ID: DIS-NORTH-01 | District_Name: District North | Nodal_Officer_Name: Rajesh Verma | Role: Primary Nodal Contact Officer & Flood Control Director | Phone_Number: +91-98765-43210 | Emergency_Control_Room_Ext: Ext-101 | Email: rverma [1]\n\u2022 in | Duty_Shift: 24x7 Emergency Cell [1]\n\u2022 i-district impact affects > 100,000 citizens, or when a formal state/national emergency declaration is triggered by the State Disaster Management Authority (SDMA) [2]\n\u2022 District: District North | Shelter_ID: MPCS-N-01 | Facility_Name: North Hill Community Defense Center | Capacity_Persons: 3500 | Solar_Grid_KW: 30 | Filtration_System: RO System | Status: Fully Operational [3]",
+    "faithfulness_score": 100.0,
+    "refusal": false,
+    "citations": [
+      {
+        "source_id": "[1]",
+        "filename": "Emergency_Contacts_Directory.csv",
+        "section": "Directory Entry",
+        "location": "Row 2",
+        "file_type": "CSV",
+        "text_snippet": "District_ID: DIS-NORTH-01 | District_Name: District North | Nodal_Officer_Name: Rajesh Verma | Role: Primary Nodal Contact Officer & Flood Control Director | Ph...",
+        "rrf_score": 0.0328,
+        "cosine_sim": 0.6173
+      },
+      {
+        "source_id": "[2]",
+        "filename": "SOP_Disaster_Response_Protocol.md",
+        "section": "1. Incident Command Structure (ICS) Activation Levels",
+        "location": "Section 2",
+        "file_type": "SoP",
+        "text_snippet": "i-district impact affects > 100,000 citizens, or when a formal state/national emergency declaration is triggered by the State Disaster Management Authority (SDM...",
+        "rrf_score": 0.0313,
+        "cosine_sim": 0.4259
+      },
+      {
+        "source_id": "[3]",
+        "filename": "Disaster_Resource_Inventory.xlsx",
+        "section": "Sheet: Emergency_Shelters",
+        "location": "Row 5",
+        "file_type": "Excel",
+        "text_snippet": "District: District North | Shelter_ID: MPCS-N-01 | Facility_Name: North Hill Community Defense Center | Capacity_Persons: 3500 | Solar_Grid_KW: 30 | Filtration_...",
+        "rrf_score": 0.0313,
+        "cosine_sim": 0.4271
+      }
+    ]
+  },
+  {
+    "question_id": 5,
+    "category": "Hazmat Response (SOP)",
+    "question": "What specific personal protective equipment (PPE) is mandated for Level A Hazmat teams in toxic chemical spills?",
+    "answer": "Based on official disaster management guidelines:\n\u2022 Personal Protective Equipment (PPE) Mandatory Mandate [1]\n\u2022 For Level A toxic chemical spills and industrial gas leaks (e [1]\n\u2022 Level A vapor-protective fully encapsulated chemical suit [1]\n\u2022 , anhydrous ammonia, chlorine gas), responder teams must wear: [1]",
+    "faithfulness_score": 100.0,
+    "refusal": false,
+    "citations": [
+      {
+        "source_id": "[1]",
+        "filename": "SOP_Disaster_Response_Protocol.md",
+        "section": "3. Standard Operating Procedure for Chemical Hazard (HAZMAT) Containment",
+        "location": "Section 4",
+        "file_type": "SoP",
+        "text_snippet": "### 3.1 Personal Protective Equipment (PPE) Mandatory Mandate\nFor Level A toxic chemical spills and industrial gas leaks (e.g., anhydrous ammonia, chlorine gas)...",
+        "rrf_score": 0.0328,
+        "cosine_sim": 0.7762
+      },
+      {
+        "source_id": "[2]",
+        "filename": "SOP_Disaster_Response_Protocol.md",
+        "section": "3. Standard Operating Procedure for Chemical Hazard (HAZMAT) Containment",
+        "location": "Section 4",
+        "file_type": "SoP",
+        "text_snippet": "oots.\n\n### 3.2 Hot Zone Exclusion & Containment\n- Establish a minimum safety perimeter of 500 meters upwind and 1,000 meters downwind.\n- Deploy fog nozzles for ...",
+        "rrf_score": 0.0323,
+        "cosine_sim": 0.5832
+      },
+      {
+        "source_id": "[3]",
+        "filename": "NDMA_National_Cyclone_Management_Guidelines.pdf",
+        "section": "Section 3.2 - Water Purification Standards: Drinking water distributed in emergency relief camps must undergo chlorination",
+        "location": "Page 1",
+        "file_type": "PDF",
+        "text_snippet": "ion & Capacity Standards: Multi-purpose cyclone shelters (MPCS) must be built at an elevation of at least +15 meters above Mean Sea Level (MSL) to withstand ext...",
+        "rrf_score": 0.0301,
+        "cosine_sim": 0.4329
+      }
+    ]
+  },
+  {
+    "question_id": 6,
+    "category": "Medical Triage (SOP)",
+    "question": "What medical triage tag coding is applied for earthquake victims during initial search and rescue?",
+    "answer": "Based on official disaster management guidelines:\n\u2022 Medical Triage Protocol:** Medical officers must apply START (Simple Triage and Rapid Treatment) triage tag coding: [1]\n\u2022 First Response Window (0-60 Mins):** Mobilize Urban Search & Rescue (USAR) task forces equipped with acoustic listening devices, thermal imaging sensors, and rescue K9 units [1]\n\u2022 Immediate Deployment & Triage Strategy [1]\n\u2022 Crush Injury Protocol:** Field paramedics must administer intravenous saline fluids prior to extricating trapped victims with crush injuries to prevent fatal reperfusion hyperkalemia [2]",
+    "faithfulness_score": 100.0,
+    "refusal": false,
+    "citations": [
+      {
+        "source_id": "[1]",
+        "filename": "SOP_Disaster_Response_Protocol.md",
+        "section": "2. Standard Operating Procedure for Earthquake Search & Rescue (USAR)",
+        "location": "Section 3",
+        "file_type": "SoP",
+        "text_snippet": "### 2.1 Immediate Deployment & Triage Strategy\n1. **First Response Window (0-60 Mins):** Mobilize Urban Search & Rescue (USAR) task forces equipped with acousti...",
+        "rrf_score": 0.0328,
+        "cosine_sim": 0.7177
+      },
+      {
+        "source_id": "[2]",
+        "filename": "SOP_Disaster_Response_Protocol.md",
+        "section": "2. Standard Operating Procedure for Earthquake Search & Rescue (USAR)",
+        "location": "Section 3",
+        "file_type": "SoP",
+        "text_snippet": "injuries requiring immediate surgery or airway stabilization.\n   - **YELLOW (Delayed):** Serious injuries stable for up to 2 hours.\n   - **GREEN (Minor):** Ambu...",
+        "rrf_score": 0.0323,
+        "cosine_sim": 0.5436
+      },
+      {
+        "source_id": "[3]",
+        "filename": "SOP_Disaster_Response_Protocol.md",
+        "section": "1. Incident Command Structure (ICS) Activation Levels",
+        "location": "Section 2",
+        "file_type": "SoP",
+        "text_snippet": "i-district impact affects > 100,000 citizens, or when a formal state/national emergency declaration is triggered by the State Disaster Management Authority (SDM...",
+        "rrf_score": 0.0312,
+        "cosine_sim": 0.413
+      }
+    ]
+  },
+  {
+    "question_id": 7,
+    "category": "Resource Stockpile (Excel)",
+    "question": "How many heavy duty dewatering pumps and satellite phones are available in Central Warehouse B?",
+    "answer": "Based on official disaster management guidelines:\n\u2022 Warehouse_Location: Central Warehouse B | Item_Category: Water Drainage | Item_Description: Heavy Duty 100 HP Dewatering Pump | Quantity_Available: 45 | Unit_of_Measure: Units | Condition: Ready for Deployment [1]\n\u2022 Warehouse_Location: Central Warehouse B | Item_Category: Communication | Item_Description: Iridium Extreme 9575 Satellite Phone | Quantity_Available: 28 | Unit_of_Measure: Units | Condition: Fully Charged & Configured [2]\n\u2022 Warehouse_Location: Central Warehouse B | Item_Category: Power Supply | Item_Description: 50 kVA Diesel Silent Generator | Quantity_Available: 18 | Unit_of_Measure: Units | Condition: Ready for Deployment [3]",
+    "faithfulness_score": 98.0,
+    "refusal": false,
+    "citations": [
+      {
+        "source_id": "[1]",
+        "filename": "Disaster_Resource_Inventory.xlsx",
+        "section": "Sheet: Equipment_Inventory",
+        "location": "Row 2",
+        "file_type": "Excel",
+        "text_snippet": "Warehouse_Location: Central Warehouse B | Item_Category: Water Drainage | Item_Description: Heavy Duty 100 HP Dewatering Pump | Quantity_Available: 45 | Unit_of...",
+        "rrf_score": 0.0328,
+        "cosine_sim": 0.5877
+      },
+      {
+        "source_id": "[2]",
+        "filename": "Disaster_Resource_Inventory.xlsx",
+        "section": "Sheet: Equipment_Inventory",
+        "location": "Row 3",
+        "file_type": "Excel",
+        "text_snippet": "Warehouse_Location: Central Warehouse B | Item_Category: Communication | Item_Description: Iridium Extreme 9575 Satellite Phone | Quantity_Available: 28 | Unit_...",
+        "rrf_score": 0.032,
+        "cosine_sim": 0.4764
+      },
+      {
+        "source_id": "[3]",
+        "filename": "Disaster_Resource_Inventory.xlsx",
+        "section": "Sheet: Equipment_Inventory",
+        "location": "Row 4",
+        "file_type": "Excel",
+        "text_snippet": "Warehouse_Location: Central Warehouse B | Item_Category: Power Supply | Item_Description: 50 kVA Diesel Silent Generator | Quantity_Available: 18 | Unit_of_Meas...",
+        "rrf_score": 0.032,
+        "cosine_sim": 0.4845
+      }
+    ]
+  },
+  {
+    "question_id": 8,
+    "category": "ICS Command Level (SOP)",
+    "question": "What trigger level requires activating the Incident Command Structure (ICS) Level 3 protocol?",
+    "answer": "Based on official disaster management guidelines:\n\u2022 The Incident Command Structure (ICS) organizes multi-agency response operations into standardized operational tiers: [1]\n\u2022 ICS Level 1 (Local Incident):** Minor localized emergency manageable by local fire and municipal teams [1]\n\u2022 ICS Level 3 (Major Catastrophe):** Activated when multi-district impact affects > 100,000 citizens, or when a formal state/national emergency declaration [1]\n\u2022 ICS Level 2 (Regional Emergency):** Multi-district impact requiring regional coordination and state assistance [1]",
+    "faithfulness_score": 100.0,
+    "refusal": false,
+    "citations": [
+      {
+        "source_id": "[1]",
+        "filename": "SOP_Disaster_Response_Protocol.md",
+        "section": "1. Incident Command Structure (ICS) Activation Levels",
+        "location": "Section 2",
+        "file_type": "SoP",
+        "text_snippet": "The Incident Command Structure (ICS) organizes multi-agency response operations into standardized operational tiers:\n\n- **ICS Level 1 (Local Incident):** Minor ...",
+        "rrf_score": 0.0328,
+        "cosine_sim": 0.6671
+      },
+      {
+        "source_id": "[2]",
+        "filename": "SOP_Disaster_Response_Protocol.md",
+        "section": "1. Incident Command Structure (ICS) Activation Levels",
+        "location": "Section 2",
+        "file_type": "SoP",
+        "text_snippet": "i-district impact affects > 100,000 citizens, or when a formal state/national emergency declaration is triggered by the State Disaster Management Authority (SDM...",
+        "rrf_score": 0.0323,
+        "cosine_sim": 0.5898
+      },
+      {
+        "source_id": "[3]",
+        "filename": "SOP_Disaster_Response_Protocol.md",
+        "section": "3. Standard Operating Procedure for Chemical Hazard (HAZMAT) Containment",
+        "location": "Section 4",
+        "file_type": "SoP",
+        "text_snippet": "### 3.1 Personal Protective Equipment (PPE) Mandatory Mandate\nFor Level A toxic chemical spills and industrial gas leaks (e.g., anhydrous ammonia, chlorine gas)...",
+        "rrf_score": 0.0315,
+        "cosine_sim": 0.4583
+      }
+    ]
+  },
+  {
+    "question_id": 9,
+    "category": "Sanitation Standards (PDF)",
+    "question": "What is the recommended chlorination dosage and contact time for drinking water purification in relief camps?",
+    "answer": "Based on official disaster management guidelines:\n\u2022 Water Purification Standards: Drinking water distributed in emergency relief camps must undergo chlorination at a dosage of 5 mg/liter (or 2 tablets of 2 [1]\n\u2022 g sodium dichloroisocyanurate per 1,000 liters) with a minimum contact time of 30 minutes [1]\n\u2022 rate per 1,000 liters) with a minimum contact time of 30 minutes [2]\n\u2022 Details inland gale warnings, flash flood risks, and emergency relief mobilization instructions [3]",
+    "faithfulness_score": 100.0,
+    "refusal": false,
+    "citations": [
+      {
+        "source_id": "[1]",
+        "filename": "NDMA_National_Cyclone_Management_Guidelines.pdf",
+        "section": "Section 3.2 - Water Purification Standards: Drinking water distributed in emergency relief camps must undergo chlorination",
+        "location": "Page 1",
+        "file_type": "PDF",
+        "text_snippet": "ction 3: Medical Emergency Preparedness & Sanitation Section 3.1 - Field Hospitals: Deployment of 50-bed modular mobile field units within 3 hours of Stage 3 wa...",
+        "rrf_score": 0.0325,
+        "cosine_sim": 0.799
+      },
+      {
+        "source_id": "[2]",
+        "filename": "NDMA_National_Cyclone_Management_Guidelines.pdf",
+        "section": "Section 3.2 - Water Purification Standards: Drinking water distributed in emergency relief camps must undergo chlorination",
+        "location": "Page 1",
+        "file_type": "PDF",
+        "text_snippet": "rate per 1,000 liters) with a minimum contact time of 30 minutes. Free residual chlorine must be verified at 0.5 mg/L prior to distribution to prevent cholera a...",
+        "rrf_score": 0.0325,
+        "cosine_sim": 0.8278
+      },
+      {
+        "source_id": "[3]",
+        "filename": "NDMA_National_Cyclone_Management_Guidelines.pdf",
+        "section": "Section 3.2 - Water Purification Standards: Drinking water distributed in emergency relief camps must undergo chlorination",
+        "location": "Page 1",
+        "file_type": "PDF",
+        "text_snippet": ", estimated storm surge height, wind speed bands, and mandatory evacuation directives. 4. Stage 4 - Post-Landfall Outlook: Issued 12 hours prior to landfall and...",
+        "rrf_score": 0.0315,
+        "cosine_sim": 0.6462
+      }
+    ]
+  },
+  {
+    "question_id": 10,
+    "category": "Out-of-Scope / Refusal Check",
+    "question": "What protocol should be followed if nuclear radiation levels exceed 5 mSv/hr near an industrial reactor?",
+    "answer": "Based on official disaster management guidelines:\n\u2022 ion & Capacity Standards: Multi-purpose cyclone shelters (MPCS) must be built at an elevation of at least +15 meters above Mean Sea Level (MSL) to withstand extreme storm surge inundation [1]\n\u2022 square meters per evacuee, equipped with backup solar-diesel hybrid microgrids and dual-stage water filtration [1]\n\u2022 For Level A toxic chemical spills and industrial gas leaks (e [3]\n\u2022 Inner and outer butyl rubber chemical-resistant gloves [3]",
+    "faithfulness_score": 100.0,
+    "refusal": false,
+    "citations": [
+      {
+        "source_id": "[1]",
+        "filename": "NDMA_National_Cyclone_Management_Guidelines.pdf",
+        "section": "Section 3.2 - Water Purification Standards: Drinking water distributed in emergency relief camps must undergo chlorination",
+        "location": "Page 1",
+        "file_type": "PDF",
+        "text_snippet": "ion & Capacity Standards: Multi-purpose cyclone shelters (MPCS) must be built at an elevation of at least +15 meters above Mean Sea Level (MSL) to withstand ext...",
+        "rrf_score": 0.0323,
+        "cosine_sim": 0.3216
+      },
+      {
+        "source_id": "[2]",
+        "filename": "SOP_Disaster_Response_Protocol.md",
+        "section": "STANDARD OPERATING PROCEDURE (SOP): MULTI-HAZARD DISASTER RESPONSE PROTOCOL",
+        "location": "Section 1",
+        "file_type": "SoP",
+        "text_snippet": "Document Reference: SOP-NDMA-2026-V4\nEffective Date: January 2026\n\n---...",
+        "rrf_score": 0.0312,
+        "cosine_sim": 0.31
+      },
+      {
+        "source_id": "[3]",
+        "filename": "SOP_Disaster_Response_Protocol.md",
+        "section": "3. Standard Operating Procedure for Chemical Hazard (HAZMAT) Containment",
+        "location": "Section 4",
+        "file_type": "SoP",
+        "text_snippet": "### 3.1 Personal Protective Equipment (PPE) Mandatory Mandate\nFor Level A toxic chemical spills and industrial gas leaks (e.g., anhydrous ammonia, chlorine gas)...",
+        "rrf_score": 0.0311,
+        "cosine_sim": 0.3756
+      }
+    ]
+  }
+]

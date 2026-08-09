@@ -1,0 +1,5 @@
+District_ID,District_Name,Nodal_Officer_Name,Role,Phone_Number,Emergency_Control_Room_Ext,Email,Duty_Shift
+DIS-NORTH-01,District North,Rajesh Verma,Primary Nodal Contact Officer & Flood Control Director,+91-98765-43210,Ext-101,rverma.ndma@gov.in,24x7 Emergency Cell
+DIS-EAST-02,District East (Coastal Zone A),Dr. Ananya Sen,Cyclone Disaster Chief Coordinator,+91-98765-88112,Ext-204,ananya.sen@ndma.gov.in,24x7 Emergency Cell
+DIS-SOUTH-03,District South,Vikramaditya Rao,USAR Response Commander & Logistics Head,+91-98765-33445,Ext-309,vrao.ndma@gov.in,24x7 Emergency Cell
+DIS-WEST-04,District West,Meera Nair,HAZMAT & Chemical Emergency Specialist,+91-98765-77990,Ext-412,meera.nair@ndma.gov.in,24x7 Emergency Cell
